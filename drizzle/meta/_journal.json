@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1761311387077,
+      "tag": "0000_absurd_silver_centurion",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "5",
+      "when": 1761311529178,
+      "tag": "0001_magical_jackal",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "5",
+      "when": 1761345567049,
+      "tag": "0002_many_jack_murdock",
+      "breakpoints": true
+    }
+  ]
+}
